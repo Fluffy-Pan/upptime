@@ -4,17 +4,17 @@
     "url": "https://unifi-cloud.vflits.com/",
     "icon": "https://icons.duckduckgo.com/ip3/unifi-cloud.vflits.com.ico",
     "slug": "unifi-controller",
-    "status": "degraded",
-    "uptime": "94.27%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "95.30%",
+    "status": "up",
+    "uptime": "94.26%",
+    "uptimeDay": "97.70%",
+    "uptimeWeek": "94.98%",
     "uptimeMonth": "58.41%",
-    "uptimeYear": "85.34%",
-    "time": 2659,
-    "timeDay": 1950,
-    "timeWeek": 1677,
-    "timeMonth": 10691,
-    "timeYear": 2736,
+    "uptimeYear": "85.33%",
+    "time": 2660,
+    "timeDay": 1942,
+    "timeWeek": 1691,
+    "timeMonth": 10588,
+    "timeYear": 2735,
     "dailyMinutesDown": {
       "2026-05-07": 110,
       "2026-05-15": 107,
@@ -130,7 +130,7 @@
       "2026-11-24": 88,
       "2026-11-23": 600,
       "2026-12-05": 473,
-      "2026-12-09": 1
+      "2026-12-09": 33
     }
   },
   {
@@ -143,10 +143,10 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "78.97%",
+    "uptimeYear": "78.96%",
     "time": 1090,
-    "timeDay": 59,
-    "timeWeek": 57,
+    "timeDay": 74,
+    "timeWeek": 59,
     "timeMonth": 74,
     "timeYear": 1087,
     "dailyMinutesDown": {
@@ -162,7 +162,7 @@
       "2026-05-02": 58,
       "2026-05-05": 58,
       "2026-07-09": 128,
-      "2026-12-09": 813,
+      "2026-12-09": 846,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -250,12 +250,12 @@
     "uptime": "97.64%",
     "uptimeDay": "40.66%",
     "uptimeWeek": "53.93%",
-    "uptimeMonth": "61.69%",
-    "uptimeYear": "93.98%",
+    "uptimeMonth": "61.62%",
+    "uptimeYear": "93.97%",
     "time": 1809,
-    "timeDay": 2056,
-    "timeWeek": 2526,
-    "timeMonth": 2466,
+    "timeDay": 2105,
+    "timeWeek": 2515,
+    "timeMonth": 2465,
     "timeYear": 1821,
     "dailyMinutesDown": {
       "2026-09-22": 340,
@@ -329,7 +329,7 @@
       "2026-12-06": 386,
       "2026-12-07": 251,
       "2026-12-08": 685,
-      "2026-12-09": 725
+      "2026-12-09": 758
     }
   }
 ]
