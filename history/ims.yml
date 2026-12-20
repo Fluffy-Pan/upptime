@@ -1,7 +1,7 @@
 url: https://ims.vflits.com
-status: degraded
-code: 200
-responseTime: 34909
-lastUpdated: 2026-12-20T00:35:19.022Z
+status: down
+code: 502
+responseTime: 1813
+lastUpdated: 2026-12-20T05:38:34.197Z
 startTime: 2024-05-20T05:07:30.739Z
 generator: Upptime <https://github.com/upptime/upptime>
