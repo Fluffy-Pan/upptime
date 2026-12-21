@@ -1,7 +1,7 @@
 url: https://unifi-cloud.vflits.com/
-status: up
+status: degraded
 code: 200
-responseTime: 1262
-lastUpdated: 2026-12-21T03:37:41.888Z
+responseTime: 2171
+lastUpdated: 2026-12-21T11:26:51.762Z
 startTime: 2024-05-20T05:07:28.073Z
 generator: Upptime <https://github.com/upptime/upptime>
