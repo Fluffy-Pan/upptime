@@ -4,17 +4,17 @@
     "url": "https://unifi-cloud.vflits.com/",
     "icon": "https://icons.duckduckgo.com/ip3/unifi-cloud.vflits.com.ico",
     "slug": "unifi-controller",
-    "status": "degraded",
+    "status": "up",
     "uptime": "94.11%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "76.22%",
-    "uptimeMonth": "85.51%",
-    "uptimeYear": "84.58%",
+    "uptimeDay": "98.81%",
+    "uptimeWeek": "76.05%",
+    "uptimeMonth": "85.47%",
+    "uptimeYear": "84.57%",
     "time": 2766,
-    "timeDay": 1607,
-    "timeWeek": 1809,
+    "timeDay": 1638,
+    "timeWeek": 1808,
     "timeMonth": 1761,
-    "timeYear": 2838,
+    "timeYear": 2837,
     "dailyMinutesDown": {
       "2026-08-01": 45,
       "2026-08-03": 130,
@@ -128,7 +128,7 @@
       "2026-12-28": 604,
       "2026-12-29": 162,
       "2026-12-30": 295,
-      "2026-12-31": 1
+      "2026-12-31": 17
     }
   },
   {
@@ -143,7 +143,7 @@
     "uptimeMonth": "0.00%",
     "uptimeYear": "72.84%",
     "time": 1060,
-    "timeDay": 72,
+    "timeDay": 67,
     "timeWeek": 60,
     "timeMonth": 66,
     "timeYear": 1057,
@@ -159,7 +159,7 @@
       "2026-05-02": 58,
       "2026-05-05": 58,
       "2026-07-09": 128,
-      "2026-12-31": 1366,
+      "2026-12-31": 1383,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -267,14 +267,14 @@
     "slug": "ims",
     "status": "degraded",
     "uptime": "96.95%",
-    "uptimeDay": "8.59%",
-    "uptimeWeek": "31.79%",
-    "uptimeMonth": "40.59%",
+    "uptimeDay": "7.42%",
+    "uptimeWeek": "31.62%",
+    "uptimeMonth": "40.56%",
     "uptimeYear": "92.01%",
     "time": 1864,
-    "timeDay": 3292,
-    "timeWeek": 3186,
-    "timeMonth": 2825,
+    "timeDay": 3120,
+    "timeWeek": 3165,
+    "timeMonth": 2821,
     "timeYear": 1889,
     "dailyMinutesDown": {
       "2026-10-21": 514,
@@ -345,7 +345,7 @@
       "2026-12-28": 1196,
       "2026-12-29": 985,
       "2026-12-30": 849,
-      "2026-12-31": 1316
+      "2026-12-31": 1333
     }
   }
 ]
